@@ -36,7 +36,7 @@
 
             <!-- Action Button -->
             <div class="hidden sm:flex items-center gap-3">
-                <a href="#download"
+                <a href="{{ '/#download' | relative_url }}"
                     class="relative group px-6 py-2.5 rounded-xl font-bold text-sm text-midnight bg-gradient-to-r from-cyanGlow to-cyanAccent hover:shadow-lg hover:shadow-cyanGlow/30 transition-all duration-300 flex items-center gap-2">
                     <i class="fa-brands fa-android text-base"></i>
                     <span>دانلود رایگان</span>
@@ -53,14 +53,13 @@
     <!-- Mobile Drawer -->
     <div id="mobile-menu"
         class="hidden md:hidden border-t border-gray-800 bg-navyDark/95 backdrop-blur-xl px-6 py-5 flex-col gap-4">
-        <a href="#features" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">قابلیت‌های کلیدی</a>
-        <a href="#security" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">امنیت و ضد فیشینگ</a>
-        <a href="#simulator" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">شبیه‌ساز زنده</a>
-        <a href="#crowdsourcing" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">شبکه گزارش‌دهی</a>
-        <a href="#contact" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">ارتباط با ما</a>
-        <a href="#faq" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">سوالات متداول</a>
+        <a href="{{ '/#features' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">قابلیت‌های کلیدی</a>
+        <a href="{{ '/#simulator' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">شبیه‌ساز زنده</a>
+        <a href="{{ '/#crowdsourcing' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">شبکه گزارش‌دهی</a>
+        <a href="{{ '/#contact' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">ارتباط با ما</a>
+        <a href="{{ '/#faq' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">سوالات متداول</a>
         <a href="{{ '/blog.html' | relative_url }}" class="mobile-link text-gray-300 hover:text-cyanGlow py-2">وبلاگ</a>
-        <a href="#download"
+        <a href="{{ '/#download' | relative_url }}"
             class="mobile-link mt-2 w-full text-center py-3 rounded-xl font-bold text-midnight bg-cyanGlow">
             دانلود مستقیم رای‌پیام
         </a>
